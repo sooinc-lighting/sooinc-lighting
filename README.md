@@ -1,16 +1,13 @@
-## Hi there 👋
+# SOOINC Lighting
 
-<!--
-**sooinc-lighting/sooinc-lighting** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SOOINC Lighting offers factory-direct crystal chandeliers and lighting from our own factory in Guzhen, Zhongshan. We serve US retail customers, plus wholesale and custom work for hotels, villas and projects. SOOINC is the online store of Shenzhen Taitong Industrial Co., Ltd.
 
-Here are some ideas to get you started:
+## Shop
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Website: [https://sooinc.com](https://sooinc.com)
+- Chandeliers: [https://sooinc.com/product-category/chandeliers/](https://sooinc.com/product-category/chandeliers/)
+- Lighting: [https://sooinc.com/product-category/lighting/](https://sooinc.com/product-category/lighting/)
+- About: [https://sooinc.com/about-us-3/](https://sooinc.com/about-us-3/)
+- Contact: [https://sooinc.com/contact-us/](https://sooinc.com/contact-us/)
+
+Company: Shenzhen Taitong Industrial Co., Ltd., Shenzhen, China
